@@ -1,0 +1,44 @@
+*{
+    font-family: Garamond, serif;
+    text-align: center;
+}
+header, footer{
+    background-color: skyblue;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 20px;
+}
+aside{
+    width: 30%;
+}
+section{
+    height: 300px;
+    width: 70%;
+    overflow: scroll;
+}
+article{
+    background-color: aliceblue;
+    height: 280px;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 20px;
+}
+img{
+    margin: 4px;
+}
+table{
+    width: 90%;
+    border: dotted 1px black;
+}
+a{
+    display: block;
+    background-color: dodgerblue;
+    color: white;
+    width: 65%;
+    font-size: 130%;
+    margin: 10px;
+    text-decoration: none;
+}
+a:hover{
+    background-color: royalblue;
+}

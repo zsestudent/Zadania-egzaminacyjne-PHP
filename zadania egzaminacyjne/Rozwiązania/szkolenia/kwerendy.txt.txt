@@ -1,0 +1,12 @@
+SELECT kod, nazwa, cena
+FROM kursy
+ORDER BY cena;
+
+SELECT nazwa FROM kursy;
+
+INSERT INTO `uczestnicy`(`imie`, `nazwisko`, `wiek`)VALUES('Tadeusz', 'Wysocki', '36');
+
+SELECT COUNT(kod_kursu) AS 'Zapisanych', nazwa
+FROM `kursy` JOIN kursy_uczestnicy
+ON kod=kod_kursu
+GROUP BY nazwa

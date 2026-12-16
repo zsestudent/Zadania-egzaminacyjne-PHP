@@ -1,0 +1,14 @@
+kw1
+SELECT * FROM `kontynenty` WHERE 1; 
+kw2
+ SELECT obiekty.nazwa, obiekty.wartoscCechy, obiekty.plik
+ FROM obiekty
+ WHERE obiekty.panstwo='Polska'
+kw3
+SELECT obiekty.idObiekt, obiekty.panstwo, obiekty.nazwa, obiekty.wartoscCechy FROM `obiekty` WHERE obiekty.idRodzaj = 10 and obiekty.idKontynent = 6;
+kw4
+INSERT INTO osiagniecia(osiagniecia.idObiekt,osiagniecia.idTurysta,osiagniecia.idOsiagniecie) VALUES('34', '2', NULL); 
+kw5
+SELECT turysci.idTurysta, turysci.nick 
+FROM `turysci` 
+WHERE 1

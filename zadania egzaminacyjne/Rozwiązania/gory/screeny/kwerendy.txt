@@ -1,0 +1,8 @@
+Kw1
+SELECT szczyty.Id, szczyty.nazwa FROM szczyty ORDER BY szczyty.wysokosc DESC;
+Kw2
+SELECT szczyty.plik , szczyty.nazwa FROM szczyty LIMIT 10; 
+Kw3
+SELECT szczyty.plik , szczyty.nazwa, szczyty.wysokosc,szczyty.pasmo, opis.opis FROM szczyty JOIN opis ON szczyty.id=opis.szczyty_id WHERE szczyty.id=1;
+Kw4
+SELECT szczyty.nazwa, szczyty.wysokosc,szczyty.pasmo FROM szczyty WHERE szczyty.pasmo LIKE 'Beskid%'; 
